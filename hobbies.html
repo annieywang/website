@@ -4,212 +4,30 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hobbies — Annie Wang</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
-<style>
-  :root{
-  --bg: #FAFAF6;
-  --ink: #1B1A17;
-  --muted: #6B6660;
-  --line: #E2E0D8;
-  --pine: #3E6259;
-  --gold: #B8860B;
-  --paper: #F0EFE9;
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-
-  body{
-    margin:0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: 'Inter', -apple-system, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .wrap{
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 0 48px;
-  }
-
-  header{
-    padding: 36px 0 28px;
-    display:flex;
-    align-items:center;
-    justify-content:flex-start;
-    gap: 20px;
-    flex-wrap: wrap;
-  }
-
-  nav{ display:flex; gap: 22px; }
-  nav a{
-    font-family:'IBM Plex Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
-    text-decoration:none;
-    padding-bottom: 3px;
-    border-bottom: 1px solid transparent;
-    transition: color .2s ease, border-color .2s ease;
-  }
-  nav a:hover, nav a.active{
-    color: var(--ink);
-    border-color: var(--pine);
-  }
-
-  section{ padding: 34px 0; }
-  section h2{
-    font-family:'Fraunces', serif;
-    font-weight: 600;
-    font-size: 18px;
-    color: var(--ink);
-    margin: 0 0 18px;
-  }
-  .hint{
-    font-size: 13px;
-    color: var(--muted);
-    font-style: italic;
-    margin: -6px 0 18px;
-  }
-
-  .ec-group{ margin-bottom: 48px; }
-  .ec-group:last-child{ margin-bottom: 0; }
-  .ec-label{
-    font-family:'Fraunces', serif;
-    font-weight: 600;
-    font-size: 24px;
-    margin: 0 0 8px;
-    text-align: center;
-  }
-  .ec-caption{
-    margin: 0 auto 20px;
-    font-size: 14px;
-    color: var(--muted);
-    text-align: center;
-    max-width: 620px;
-  }
-
-  .caption-overlay{
-    position: absolute; inset: 0;
-    background: rgba(27,26,23,0.75);
-    color:#fff;
-    display:flex; align-items:center; justify-content:center;
-    text-align:center; padding: 12px;
-    font-size: 12px; line-height: 1.4;
-    opacity: 0;
-    transition: opacity .2s ease;
-  }
-  .collage-item:hover .caption-overlay{ opacity: 1; }
-
-  .collage-exact{
-    display:grid;
-    grid-template-columns: repeat(5, 1fr);
-    grid-template-rows: 1.15fr 1fr 1fr 1fr 1fr;
-    aspect-ratio: 16 / 10;
-    gap: 4px;
-    margin-top: 10px;
-  }
-  .collage-exact .collage-item{
-    position: relative;
-    overflow: hidden;
-    border-radius: 4px;
-  }
-  .collage-exact .collage-item img{
-    width:100%; height:100%; object-fit: cover; display:block;
-  }
-
-  .collage-exact .item-1{ grid-column: 1 / 2; grid-row: 1 / 4; }
-  .collage-exact .item-2{ grid-column: 2 / 4; grid-row: 1 / 2; }
-  .collage-exact .item-3{ grid-column: 4 / 5; grid-row: 1 / 2; }
-  .collage-exact .item-4{ grid-column: 5 / 6; grid-row: 1 / 3; }
-  .collage-exact .item-5{ grid-column: 2 / 3; grid-row: 2 / 4; }
-  .collage-exact .item-6{ grid-column: 3 / 5; grid-row: 2 / 4; }
-  .collage-exact .item-7{ grid-column: 5 / 6; grid-row: 3 / 5; }
-  .collage-exact .item-8{ grid-column: 1 / 3; grid-row: 4 / 6; }
-  .collage-exact .item-9{ grid-column: 3 / 5; grid-row: 4 / 6; }
-  .collage-exact .item-10{ grid-column: 5 / 6; grid-row: 5 / 6; }
-
-  @media (max-width: 640px){
-    .collage-exact{
-      grid-template-columns: repeat(2, 1fr);
-      grid-auto-rows: 130px;
-      aspect-ratio: auto;
-    }
-    .collage-exact .collage-item{
-      grid-column: auto !important;
-      grid-row: auto !important;
-    }
-  }
-
-  .collage-tennis-exact{
-    display:grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(6, 1fr);
-    aspect-ratio: 16 / 10;
-    gap: 4px;
-    margin-top: 10px;
-  }
-  .collage-tennis-exact .collage-item{
-    position: relative;
-    overflow: hidden;
-    border-radius: 4px;
-  }
-  .collage-tennis-exact .collage-item img{
-    width:100%; height:100%; object-fit: cover; display:block;
-  }
-
-  .collage-tennis-exact .t-item-1{ grid-column: 1 / 2; grid-row: 1 / 4; }
-  .collage-tennis-exact .t-item-2{ grid-column: 1 / 2; grid-row: 4 / 7; }
-  .collage-tennis-exact .t-item-3{ grid-column: 2 / 3; grid-row: 1 / 3; }
-  .collage-tennis-exact .t-item-4{ grid-column: 2 / 3; grid-row: 3 / 5; }
-  .collage-tennis-exact .t-item-5{ grid-column: 2 / 3; grid-row: 5 / 7; }
-  .collage-tennis-exact .t-item-6{ grid-column: 3 / 4; grid-row: 1 / 4; }
-  .collage-tennis-exact .t-item-7{ grid-column: 3 / 4; grid-row: 4 / 7; }
-
-  @media (max-width: 640px){
-    .collage-tennis-exact{
-      grid-template-columns: repeat(2, 1fr);
-      grid-auto-rows: 130px;
-      aspect-ratio: auto;
-    }
-    .collage-tennis-exact .collage-item{
-      grid-column: auto !important;
-      grid-row: auto !important;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce){
-    * { transition: none !important; scroll-behavior: auto !important; }
-  }
-
-  :focus-visible{ outline: 2px solid var(--pine); outline-offset: 3px; }
-</style>
+<link href="style.css" rel="stylesheet">
 </head>
 <body>
-
 <div class="wrap">
 
   <header>
+    <a class="home-btn" href="index.html" aria-label="Home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#56768C"/></svg>
+    </a>
     <nav>
-      <a href="index.html">About</a>
+      <a href="about.html">About</a>
       <a href="hobbies.html" class="active">Hobbies</a>
       <a href="projects.html">Projects</a>
     </nav>
   </header>
 
-  <section id="hobbies">
+  <section>
     <p class="hint">*hover on photo for more!</p>
 
     <div class="ec-group">
       <h3 class="ec-label">Photography</h3>
       <p class="ec-caption">As an avid photographer shooting on a Canon EOS Rebel T4i, I enjoy using my perspective to capture nature's small and often overlooked beauties.</p>
-      <div class="collage-exact">
+      <div class="collage collage-exact">
         <div class="collage-item item-1"><img src="photography/36EDE5ED-AC64-4993-8BA7-9EB00BB161F3_1_105_c.jpeg" alt="Photography"><div class="caption-overlay"><p>Sun Moon lake</p></div></div>
         <div class="collage-item item-2"><img src="photography/95F2DEF2-8FC0-4DE5-9D57-4E025D692C3C.jpeg" alt="Photography"><div class="caption-overlay"><p>Alaska Range</p></div></div>
         <div class="collage-item item-3"><img src="photography/3024135D-7D7E-4038-AC3B-626D22787FC0_1_105_c.jpeg" alt="Photography"><div class="caption-overlay"><p>Lotus Pond</p></div></div>
@@ -226,20 +44,18 @@
     <div class="ec-group">
       <h3 class="ec-label">Tennis</h3>
       <p class="ec-caption">Through years of playing competitive tennis in both team and individual settings, I've developed the discipline and mental resilience that continue to shape how I approach challenges, collaboration, and personal growth today.</p>
-      <div class="collage-tennis-exact">
+      <div class="collage collage-tennis-exact">
         <div class="collage-item t-item-1"><img src="tennis/E2C9EEA8-8938-4429-A542-99DEC6B3A482_1_201_a.jpeg" alt="Tennis"><div class="caption-overlay"><p>TAMU club tennis team</p></div></div>
         <div class="collage-item t-item-2"><img src="tennis/C7290F3F-7CBA-4004-8864-997C12AA024A_1_105_c.jpeg" alt="Tennis"><div class="caption-overlay"><p>UIL 6A state team finalist</p></div></div>
         <div class="collage-item t-item-3"><img src="tennis/35AB836D-BCFD-4AE4-8760-4E51BD4B325F_1_201_a.jpeg" alt="Tennis"><div class="caption-overlay"><p>Playing mixed doubles at the state championship</p></div></div>
         <div class="collage-item t-item-4"><img src="tennis/34E52816-A2CA-4E27-A2DB-96085AAA7EA5_1_105_c.jpeg" alt="Tennis"><div class="caption-overlay"><p>Group hug for me and my graduating class after our final team match</p></div></div>
         <div class="collage-item t-item-5"><img src="tennis/C43A6023-AC54-4889-83EF-CCE15EECB6DA_1_105_c.jpeg" alt="Tennis"><div class="caption-overlay"><p>Me and the GET team, a nonprofit organization that organizes tennis tournaments and donates all funds to environmentally conscious activities.</p></div></div>
         <div class="collage-item t-item-6"><img src="tennis/E7823374-3F46-4A09-AAB5-EDAF60C77C00_1_105_c.jpeg" alt="Tennis"><div class="caption-overlay"><p>Girls doubles regional finalists</p></div></div>
-        <div class="collage-item t-item-7"><img src="tennis/770FB18E-F033-499E-8160-2D411DEC620E_1_105_c.jpeg" alt="Tennis"><div class="caption-overlay"><p>Playing singles at the state seminfinals</p></div></div>
+        <div class="collage-item t-item-7"><img src="tennis/770FB18E-F033-499E-8160-2D411DEC620E_1_105_c.jpeg" alt="Tennis"><div class="caption-overlay"><p>Playing singles at the state semifinals</p></div></div>
       </div>
     </div>
-      
   </section>
 
 </div>
-
 </body>
 </html>
