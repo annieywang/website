@@ -65,3 +65,15 @@ section{padding:34px 0}
   .project-row{flex-direction:column;align-items:flex-start}
   .project-photo{width:100%}
 }
+
+/* blue palette */
+:root{
+  --bg:#F7FBFF;
+  --ink:#0B1F33;
+  --muted:#4F6478;
+  --pine:#2171B5;
+  --paper:#DEEBF7;
+}
+nav a:hover,nav a.active{color:#2171B5}
+.home-btn circle{fill:#2171B5}
+h1,.ec-label,.project-title{color:#084594}
