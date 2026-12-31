@@ -69,14 +69,16 @@ section{padding:34px 0}
 /* white, black and muted blues */
 :root{
   --bg:#FFFFFF;
-  --ink:#2F4A66;     /* regular text: muted dark blue */
-  --muted:#2F4A66;
-  --pine:#4F7FA8;    /* links: muted light blue */
+  --ink:#000000;     /* text: black */
+  --muted:#000000;
+  --pine:#4F7FA8;    /* links: muted blue */
   --paper:#EEF3F8;
 }
 h1,.ec-label,.project-title{color:#000}
-a,nav a,.contact-line a{color:#4F7FA8}
-nav a:hover,nav a.active{color:#000}
-.home-btn circle{fill:#4F7FA8}
-a{text-decoration:none}
+a,.contact-line a{color:#4F7FA8;text-decoration:none}
 a:hover{text-decoration:underline}
+
+/* top bar: black, turns blue on hover, tap, or current page */
+nav a{color:#000}
+nav a:hover,nav a:active,nav a.active{color:#4F7FA8;text-decoration:none}
+.home-btn circle{fill:#4F7FA8}
